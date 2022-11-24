@@ -1,1 +1,1 @@
-Welcome to the FastEdit wiki!
+FastEdit is a Python library to edit videos. Thanks to it you can manipulate videos and/or audios with actions such as cut, loop, or concatenate.
