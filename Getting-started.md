@@ -1,8 +1,10 @@
 # Installation
 
-## Using `pip`
+FastEdit is based on FFmpeg which means it has to be installed on your machine before using FastEdit.
 
-If `pip` is installed on your machine, you can install the latest version of FastEdit by typing the following command:
+### Using `pip`
+
+If `pip` is installed on your machine, you can install FastEdit by typing the following command:
 
 ```
 pip install fastedit
