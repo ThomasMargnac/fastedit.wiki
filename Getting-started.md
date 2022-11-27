@@ -35,7 +35,7 @@ from fastedit.Medias import Video
 
 
 # Importing video
-your_video = Video("input.mp4")
+video = Video("input.mp4")
 ```
 
 Then you can apply some methods to the video:
